@@ -1,0 +1,8 @@
+{
+  "name": "Mínima Admin",
+  "description": "A sophisticated botanical order management dashboard with a minimal, editorial aesthetic.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
